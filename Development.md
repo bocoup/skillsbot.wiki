@@ -1,15 +1,21 @@
-## Database setup:
+## Initial project setup:
 
-1. `npm install`
-1. `npm run get-secrets`
-1. create a new skillsbot testing database with:
-  * `npm run db -- -c 'CREATE DATABASE skillsbot_yourname;'`
-  * You can delete this db later with the following:
-    * `npm run db -- -d pombot -c 'DROP DATABASE skillsbot_yourname;'`
-1. Update the `.env` file `DB_NAME` with your database name, eg. `DB_NAME=skillsbot_yourname`
-1. `npm run migrate:up`
-1. At any time you can query the `slack_team` database with:
-  * `npm run db -- -c 'select id, token, slack_id, is_active, created_at, updated_at from slack_team;'`
+1. Install project dependencies
+ * `npm install`
+2. Fetch project secrets into `.env` file
+ * `npm run get-secrets`
+3. Update the `.env` file, setting a custom database name, just for you
+ * `DB_NAME=skillsbot-yourname`
+4. Create your test database:
+ * `(eval export $(cat .env | sed 's/^DB_/PG/'); createdb $PGNAME)`
+5. Initialize the database
+ * `npm run migrate:up`
+
+At any time you can query the `slack_team` table (for example) with:
+
+```bash
+npm run db -- -c 'select id, token, slack_id, is_active, created_at, updated_at from slack_team;'
+```
 
 ## Ngrok setup:
 
@@ -43,10 +49,15 @@
 ## Importing Bocoup expertise data
 
 1. Add the Bocoup db secrets to your `.env` file:
-  * `ssh nest.bocoup.com "cat /mnt/secrets/bocoup-db-production" | sed "s/^/BOCOUP_/" >> .env`
+  * `ssh nest.bocoup.com 'cat /mnt/secrets/bocoup-db-production' | sed 's/^/BOCOUP_/' >> .env`
 1. Tell the bot to migrate Bocoup expertise data to your database:
   * `/dm @your_bot_name ​bocoup-import`
 1. Query the bot (eg. `me`, `find javascript`, etc) and verify that data imported correctly.
+
+## Cleanup
+
+1. Remove test database
+   * `(eval export $(cat .env | sed 's/^DB_/PG/'); dropdb $PGNAME)`
 
 ## Notes
 
