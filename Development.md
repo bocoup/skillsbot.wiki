@@ -1,3 +1,12 @@
+## Development dependencies:
+
+* postgres (`psql`, `createdb`, `dropdb`, etc)
+ * `brew install postgres` or https://www.postgresql.org/download/
+* ngrok
+ * `brew install homebrew/binary/ngrok2` or https://ngrok.com/download
+* Node 4.3.x or newer
+ * `brew install node` or https://nodejs.org/
+
 ## Initial project setup:
 
 1. Install project dependencies
@@ -19,7 +28,6 @@ npm run db -- -c 'select id, token, slack_id, is_active, created_at, updated_at 
 
 ## Ngrok setup:
 
-1. Install ngrok.
 1. Run `ngrok http 8000` in a separate window. This process will need to stay running for a while.
 1. Note the HTTPS url, it will look something like <https://e2d1dd50.ngrok.io>.
 
