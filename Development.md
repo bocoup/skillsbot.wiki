@@ -7,7 +7,7 @@
 * Node 4.3.x or newer
  * `brew install node` or https://nodejs.org/
 
-Also, you'll need to be connected to the Bocoup VPN, or be in one of the Bocoup offices.
+Also, you'll need to be connected to the [Bocoup VPN](https://github.com/bocoup/infrastructure/wiki/VPN-Access), or be in one of the Bocoup offices.
 
 ## Initial project setup
 
