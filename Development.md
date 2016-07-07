@@ -1,4 +1,4 @@
-## Development dependencies:
+## Development dependencies
 
 * postgres (`psql`, `createdb`, `dropdb`, etc)
  * `brew install postgres` or https://www.postgresql.org/download/
@@ -7,7 +7,7 @@
 * Node 4.3.x or newer
  * `brew install node` or https://nodejs.org/
 
-## Initial project setup:
+## Initial project setup
 
 1. Install project dependencies
  * `npm install`
@@ -26,12 +26,12 @@ At any time you can query the `slack_team` table (for example) with:
 npm run db -- -c 'select id, token, slack_id, is_active, created_at, updated_at from slack_team;'
 ```
 
-## Ngrok setup:
+## Ngrok setup
 
 1. Run `ngrok http 8000` in a separate window. This process will need to stay running for a while.
 1. Note the HTTPS url, it will look something like <https://e2d1dd50.ngrok.io>.
 
-## Slack app setup:
+## Slack app setup
 
 1. Create a new Slack app at <https://api.slack.com/apps/new>
   1. Enter an app name like "Skillsbot Cowboy" (but using your name)
