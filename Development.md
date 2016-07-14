@@ -18,7 +18,7 @@ Also, you'll need to be connected to the [Bocoup VPN](https://github.com/bocoup/
 3. Update the `.env` file, setting a custom database name, just for you
  * `DB_NAME=skillsbot-yourname`
 4. Create your test database:
- * `(eval export $(cat .env | sed 's/^DB_/PG/'); createdb $PGNAME)`
+ * `npm run db:create`
 5. Initialize the database
  * `npm run migrate:up`
 
@@ -59,7 +59,7 @@ npm run db -- -c 'select id, token, slack_id, is_active, created_at, updated_at 
 ## Importing Bocoup expertise data
 
 1. Add the Bocoup db secrets to your `.env` file:
-  * `ssh nest.bocoup.com 'cat /mnt/secrets/bocoup-db-production' | sed 's/^/BOCOUP_/' >> .env`
+  * `ssh nest.bocoup.com cat /mnt/secrets/rds-bocoup-db/db/bocoup | sed 's/^PG/BOCOUP_DB_/' >> .env`
 1. Tell the bot to migrate Bocoup expertise data to your database:
   * `/dm @your_bot_name ​bocoup-import`
 1. Query the bot (eg. `me`, `find javascript`, etc) and verify that data imported correctly.
@@ -67,7 +67,7 @@ npm run db -- -c 'select id, token, slack_id, is_active, created_at, updated_at 
 ## Cleanup
 
 1. Remove test database
-   * `(eval export $(cat .env | sed 's/^DB_/PG/'); dropdb $PGNAME)`
+   * `npm run db:drop`
 
 ## Notes
 
