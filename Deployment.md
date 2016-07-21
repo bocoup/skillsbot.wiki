@@ -25,7 +25,7 @@ Deploy `master` branch to the provisioned production server:
 
 ### Notes
 
-* You should be able to restart the bot service with `ssh pombot.bocoup.com sudo service pombot restart`, and the bot should stop and restart.
+* You should be able to restart the bot service with `ssh skillsbot.bocoup.com sudo service slack_bot restart`, and the bot should stop and restart.
 
 ## Vagrant
 
