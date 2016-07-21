@@ -23,6 +23,10 @@ Deploy `master` branch to the provisioned production server:
 ./deploy/run-playbook.sh deploy production
 ```
 
+### Notes
+
+* You should be able to restart the bot service with `ssh pombot.bocoup.com sudo service pombot restart`, and the bot should stop and restart.
+
 ## Vagrant
 
 In order to test deployment before actually deploying to production, follow these instructions:
@@ -92,7 +96,7 @@ If you make a mistake and need to reset the upstart script to its default values
 1. Visit <https://skillsbot.loc> and add the app to the Bocoup slack team for testing
 1. You should be able to interact with the bot in DM, like `/dm @skillsbot_yourname help`
 
-## Notes
+### Notes
 
 * You should be able to restart the bot service with `ssh skillsbot.loc sudo service slack_bot restart`, and the bot should stop and restart.
 * You should be able to restart the vagrant vm `ssh skillsbot.loc sudo shutdown -r now`, and the bot should restart automatically with the box.
