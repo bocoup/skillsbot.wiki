@@ -48,6 +48,7 @@ Note these amendments to the Development instructions:
 * _Don't_ run ngrok.
 * _Do_ use <https://skillsbot.loc> and <https://skillsbot.loc/authorize> for the slack app URLs.
 * _Don't_ actually run the server with the `npm run start-dev` command, or any of the instructions following it.
+* _Do_ add the Bocoup db secrets to your `.env` file via the instructions in step 1 of the [Importing Bocoup expertise data](https://github.com/bocoup/skillsbot/wiki/Development#importing-bocoup-expertise-data) section.
 
 ### Create the vagrant box
 
