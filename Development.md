@@ -77,7 +77,7 @@ npm run db -- -c 'SELECT id, token, slack_id, is_active, created_at, updated_at 
 1. Add the Bocoup db secrets to your `.env` file:
   * `ssh nest.bocoup.com cat /mnt/secrets/rds-bocoup-db/db/bocoup | sed 's/^PG/BOCOUP_DB_/' >> .env`
 1. Tell the bot to migrate Bocoup expertise data to your database:
-  * `/dm @your_bot_name ​bocoup-import`
+  * `/dm @ skillsbot_yourname bocoup-import`
 1. Query the bot (eg. `me`, `find javascript`, etc) and verify that data imported correctly.
 
 ## Cleanup
