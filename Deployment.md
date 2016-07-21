@@ -25,7 +25,8 @@ Deploy `master` branch to the provisioned production server:
 
 ### Notes
 
-* You should be able to restart the bot service with `ssh -t skillsbot.bocoup.com sudo service slack_bot restart` (you'll need to enter your sudo password), and the bot should stop and restart.
+* You should be able to restart the bot service with the following command (you'll need to enter your sudo password), and all active integration bots should disconnect and reconnect:
+  * `ssh -t skillsbot.bocoup.com sudo service slack_bot restart`
 
 ## Vagrant
 
@@ -98,5 +99,7 @@ If you make a mistake and need to reset the upstart script to its default values
 
 ### Notes
 
-* You should be able to restart the bot service with `ssh skillsbot.loc sudo service slack_bot restart`, and the bot should stop and restart.
-* You should be able to restart the vagrant vm `ssh skillsbot.loc sudo shutdown -r now`, and the bot should restart automatically with the box.
+* You should be able to restart the bot service with the following command, and all active integration bots should disconnect and reconnect:
+  * `ssh skillsbot.loc sudo service slack_bot restart`
+* You should be able to restart the vagrant vm with the following command, and all active integration bots should reconnect automatically when the box restarts:
+  * `ssh skillsbot.loc sudo shutdown -r now`
