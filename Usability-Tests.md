@@ -1,1 +1,1 @@
-tk
+[Command naming test script](https://github.com/bocoup/skillsbot/wiki/Command-Naming-Test-Script) - week of July 25, 2016
