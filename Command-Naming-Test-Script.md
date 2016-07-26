@@ -27,28 +27,24 @@ OK, great. We're done with the questions, and we can start looking at things.
 
 # Usability Test
 
-First, I'm just going to ask you to ask you to run a few commands. Prior to running each command I will ask you what information you expect the command to provide.
+Talk to Skills Bot:
 
-- command k - type in skills and hit enter 
-- type "help"
+- Press `Cmd-K`, then type in "skills" and press `Enter`.
+- Type "help"
+
+Perform a few tasks:
+
 - Which person (or people) has the highest possible level of both interest and experience for the "work scoping" skill?
   - Tip: If the tester needs some assistance, have them type "help" and/or "find" 
   - The user will need to determine which is higher, 1 or 5
-
 - What do the numbers 1-5 for experience and interest mean?
   - If they don't know, ask them to try to figure it out.
   - Are the command descriptions obvious enough for them to figure this out?
-
 - What might you do with this data?
-
 - What percentage of people have the highest possible interest level for the "javascript" skill? how about for experience?
-
 - How many programming language related skills are there?
-
 - What skills have you rated at the maximum possible level for both experience and interest?
-
 - What skills have you not yet rated? Are there any?
-
 - Update your experience and interest level for the "User Research"
 
 
