@@ -19,7 +19,7 @@ Do you have any questions before we begin?
 
 Before we look at the site, I'd like to ask you just a few quick questions. First, what's your role at Bocoup?
 
-How do you (if you use it at all) currently use Skillsbot? What kind of information are you looking for?
+How do you (if you use it at all) currently use Robocoop? What kind of information are you looking for?
 What do you like about the experience? What could be improved on?
 
 OK, great. We're done with the questions, and we can start looking at things.
